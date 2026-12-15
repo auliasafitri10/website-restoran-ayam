@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ayam Juara – Pesanan</title><link rel="stylesheet" href="style (1).css"></head>
+<body data-page="pesanan">
+<header class="top"><a class="logo" href="index.html">🍗 Ayam Juara</a><nav aria-label="Navigasi utama"><a  href="index.html">Menu</a><a class="on" href="pesanan.html">Pesanan <span id="badge" class="badge">0</span></a><a  href="transaksi.html">Transaksi</a></nav></header>
+<main><h1>Pesanan Kamu</h1>
+<div class="layout">
+<section class="panel" aria-labelledby="dp"><h2 id="dp">Daftar pesanan</h2><ul id="daftar" style="padding:0"></ul></section>
+<aside class="panel" aria-label="Ringkasan dan data pemesan">
+<div class="ringkas"><h2>Ringkasan</h2>
+<p><span>Subtotal</span><span id="sub">Rp 0</span></p><p><span>Diskon</span><span id="diskon">- Rp 0</span></p><p><span>PPN 10%</span><span id="pajak">Rp 0</span></p><p class="total"><span>Total</span><span id="total">Rp 0</span></p></div>
+<label for="kodePromo">Kode promo</label>
+<div class="promo"><input id="kodePromo" placeholder="AYAM10"><button type="button" id="btnPromo">Pakai</button></div><p id="infoPromo" class="pesan"></p>
+<form id="formPesan" novalidate>
+<label for="nama">Nama pemesan</label><input id="nama" autocomplete="name"><span id="e-nama" class="error"></span>
+<label for="hp">Nomor HP</label><input id="hp" inputmode="numeric" placeholder="08xxxxxxxxxx"><span id="e-hp" class="error"></span>
+<label for="tipe">Tipe pesanan</label><select id="tipe"><option value="">— Pilih —</option><option>Dine-in</option><option>Take-away</option><option>Delivery</option></select><span id="e-tipe" class="error"></span>
+<label for="lokasi" id="lblLokasi">Catatan lokasi (opsional)</label><input id="lokasi"><span id="e-lokasi" class="error"></span>
+<label for="bayar">Metode pembayaran</label><select id="bayar"><option value="">— Pilih —</option><option>Tunai</option><option>QRIS</option><option>Transfer Bank</option></select><span id="e-bayar" class="error"></span>
+<label for="catatan">Catatan untuk dapur</label><textarea id="catatan" rows="2" placeholder="Contoh: sambal dipisah"></textarea>
+<button class="btn" type="submit" style="width:100%;margin-top:1rem">Pesan sekarang</button>
+</form></aside></div></main>
+<footer><p>© 2026 Ayam Juara · UAS Pemrograman Web 1 · Universitas Pamulang Kampus Serang</p></footer><div id="toast" class="toast" role="status"></div><script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="app (1).js"></script></body></html>

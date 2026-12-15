@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ayam Juara – Transaksi</title><link rel="stylesheet" href="style (1).css"></head>
+<body data-page="transaksi">
+<header class="top"><a class="logo" href="index.html">🍗 Ayam Juara</a><nav aria-label="Navigasi utama"><a  href="index.html">Menu</a><a  href="pesanan.html">Pesanan <span id="badge" class="badge">0</span></a><a class="on" href="transaksi.html">Transaksi</a></nav></header>
+<main><h1>Riwayat Transaksi</h1>
+<section class="stat" aria-label="Statistik"><div>Jumlah transaksi<b id="jml">0</b></div><div>Total pendapatan<b id="omzet">Rp 0</b></div><div>Belum selesai<b id="proses">0</b></div></section>
+<div class="tools"><select id="filterStatus" aria-label="Filter status" style="max-width:200px"><option value="semua">Semua status</option><option>Diproses</option><option>Siap</option><option>Selesai</option></select><button id="hapusSemua" class="x">Hapus semua riwayat</button></div>
+<div class="scroll"><table><thead><tr><th>ID / Waktu</th><th>Pemesan</th><th>Tipe</th><th>Item</th><th>Total</th><th>Status</th><th>Aksi</th></tr></thead><tbody id="isi"></tbody></table></div>
+<p style="margin-top:.8rem;color:var(--abu)">Klik tombol status untuk mengubah: Diproses → Siap → Selesai.</p></main>
+<footer><p>© 2026 Ayam Juara · UAS Pemrograman Web 1 · Universitas Pamulang Kampus Serang</p></footer><div id="toast" class="toast" role="status"></div><script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="app (1).js"></script></body></html>

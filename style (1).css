@@ -1,0 +1,56 @@
+:root{--merah:#6d3fc0;--kuning:#b79cff;--arang:#0f1b3d;--krem:#f4f3fb;--abu:#5c6382;--hijau:#2b8a3e;--garis:#d9d6ee}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Trebuchet MS",Verdana,sans-serif;background:var(--krem);color:var(--arang);line-height:1.5}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--kuning);outline-offset:2px}
+.top{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;padding:.8rem 5%;background:var(--merah);color:#fff;position:sticky;top:0;z-index:5}
+.logo{font-family:Georgia,serif;font-weight:700;font-size:1.5rem;text-decoration:none}
+nav{display:flex;gap:1.2rem}
+nav a{text-decoration:none;padding:.2rem 0;border-bottom:3px solid transparent}
+nav a.on,nav a:hover{border-color:var(--kuning)}
+.badge{background:var(--kuning);color:var(--arang);border-radius:99px;padding:0 .5rem;font-size:.8rem;font-weight:700}
+main{max-width:1100px;margin:auto;padding:1.5rem 5%}
+.hero{background:var(--arang);color:#fff;border-radius:14px;padding:2.5rem 2rem;margin-bottom:2rem;border-left:12px solid var(--kuning)}
+.hero h1{font-family:Georgia,serif;font-size:clamp(1.8rem,5vw,3rem);line-height:1.1;margin-bottom:.6rem}
+.hero p{max-width:50ch;color:#d6d9f5}
+h2{font-family:Georgia,serif;margin:1rem 0}
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1rem}
+input,select,textarea{font:inherit;padding:.55rem .7rem;border:2px solid var(--garis);border-radius:8px;background:#fff;width:100%}
+.tools input{max-width:280px}
+button{font:inherit;cursor:pointer;border:0;border-radius:8px;padding:.5rem .9rem;background:var(--garis);color:var(--arang)}
+button:hover{filter:brightness(.95)}
+.kat button.aktif,.btn{background:var(--merah);color:#fff}
+.btn{font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem}
+.card{background:#fff;border:2px solid var(--garis);border-radius:12px;padding:1rem;display:flex;flex-direction:column;gap:.4rem}
+.card .emo{font-size:2.6rem}
+.card h3{font-size:1.05rem}
+.card p{color:var(--abu);font-size:.9rem;flex:1}
+.card .harga{font-weight:700;color:var(--merah)}
+.tag{font-size:.75rem;background:var(--kuning);padding:0 .5rem;border-radius:4px;align-self:flex-start}
+.layout{display:grid;grid-template-columns:1.2fr 1fr;gap:1.5rem;align-items:start}
+.panel{background:#fff;border:2px solid var(--garis);border-radius:12px;padding:1.2rem}
+.row{display:grid;grid-template-columns:1fr auto auto auto;gap:.8rem;align-items:center;padding:.7rem 0;border-bottom:1px dashed var(--garis);list-style:none}
+.qty{display:flex;gap:.5rem;align-items:center}
+.qty button{padding:.1rem .6rem}
+.x{background:none;color:var(--merah)}
+.kosong{padding:1rem 0;color:var(--abu);list-style:none}
+.ringkas p{display:flex;justify-content:space-between}
+.total{font-size:1.3rem;font-weight:700;border-top:2px solid var(--arang);margin-top:.5rem;padding-top:.5rem}
+label{display:block;font-weight:700;margin:.8rem 0 .2rem}
+.error{color:var(--merah);font-size:.85rem;min-height:1.1em;display:block}
+.promo{display:flex;gap:.5rem;margin:.5rem 0}
+.pesan{font-size:.85rem;color:var(--hijau)}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-bottom:1rem}
+.stat div{background:#fff;border:2px solid var(--garis);border-radius:12px;padding:1rem}
+.stat b{display:block;font-size:1.4rem;color:var(--merah)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff;min-width:680px}
+th,td{padding:.6rem;text-align:left;border-bottom:1px solid var(--garis);vertical-align:top;font-size:.92rem}
+th{background:var(--arang);color:#fff}
+.s{padding:.15rem .6rem;border-radius:99px;font-weight:700;font-size:.8rem;border:0}
+.s-Diproses{background:#e4dcff}.s-Siap{background:#cfe0ff}.s-Selesai{background:#c8f0d0}
+footer{text-align:center;padding:2rem 5%;color:var(--abu);font-size:.9rem}
+.toast{display:none;position:fixed;bottom:1.2rem;left:50%;transform:translateX(-50%);background:var(--arang);color:#fff;padding:.7rem 1.2rem;border-radius:99px;z-index:9}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.row{grid-template-columns:1fr auto;}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
